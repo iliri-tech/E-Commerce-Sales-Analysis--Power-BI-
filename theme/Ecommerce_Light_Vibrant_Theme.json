@@ -1,0 +1,88 @@
+{
+  "name": "Ecommerce Light Vibrant",
+  "dataColors": [
+    "#2563EB",
+    "#F97316",
+    "#16A34A",
+    "#0EA5E9",
+    "#FACC15",
+    "#8B5CF6",
+    "#EF4444",
+    "#14B8A6"
+  ],
+  "background": "#F4F7FB",
+  "foreground": "#1F2937",
+  "tableAccent": "#2563EB",
+  "good": "#16A34A",
+  "neutral": "#F97316",
+  "bad": "#EF4444",
+  "maximum": "#2563EB",
+  "center": "#FACC15",
+  "minimum": "#F97316",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#2563EB" },
+    "title": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#1F2937" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1F2937" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#6B7280" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          { "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }
+        ],
+        "border": [
+          { "show": true, "color": { "solid": { "color": "#E5EAF2" } }, "radius": 12 }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#1F2937" } },
+            "fontSize": 12,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "visualHeader": [{ "show": false }],
+        "categoryAxis": [
+          { "labelColor": { "solid": { "color": "#6B7280" } }, "gridlineShow": false }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": { "solid": { "color": "#6B7280" } },
+            "gridlineColor": { "solid": { "color": "#E5EAF2" } }
+          }
+        ],
+        "legend": [
+          { "labelColor": { "solid": { "color": "#6B7280" } } }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          { "color": { "solid": { "color": "#F4F7FB" } }, "transparency": 0 }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          { "color": { "solid": { "color": "#2563EB" } }, "fontSize": 28 }
+        ],
+        "categoryLabels": [
+          { "color": { "solid": { "color": "#6B7280" } }, "fontSize": 11 }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "fontColor": { "solid": { "color": "#1F2937" } },
+            "background": { "solid": { "color": "#FFFFFF" } }
+          }
+        ]
+      }
+    }
+  }
+}
